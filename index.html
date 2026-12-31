@@ -221,6 +221,20 @@
       reserved.</small>
   </footer>
   <script src="script.js"></script>
+  <script>
+    function gtag_report_conversion(url) {
+      var callback = function () {
+        if (typeof (url) != 'undefined') {
+          window.location = url;
+        }
+      };
+      gtag('event', 'conversion', {
+        'send_to': 'AW-18660891706/Q2hSCMCBm9kdELq4msJF',
+        'event_callback': callback
+      });
+      return false;
+    }
+  </script>
 </body>
 
 </html>
